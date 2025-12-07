@@ -1,0 +1,63 @@
+/* General Page Styling */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2563eb, #9333ea);
+    font-family: Arial, sans-serif;
+}
+
+#count{
+    font-size: 80px;
+    font-weight: bold;
+    color: rgb(212, 249, 3);
+    margin: 0 0 20px 0;
+}
+
+/* Counter Text */
+#counttext {
+    font-size: 80px;
+    font-weight: bold;
+    color: white;
+    margin: 0 0 20px 0;
+}
+
+/* Button Container */
+#btncontainer {
+    display: flex;
+    gap: 15px;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 25px;
+    font-size: 18px;
+    text-transform: capitalize;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: white;
+    color: #333;
+    transition: 0.25s ease-in-out;
+    font-weight: bold;
+}
+
+/* Hover Effects for Buttons */
+.btn:hover {
+    transform: scale(1.1);
+    background: #f1f1f1;
+}
+
+/* Special Colors (Optional) */
+.btn:nth-child(1) { background-color: #22c55e; color: white; } /* Increase */
+.btn:nth-child(1):hover { background-color: #16a34a; }
+
+.btn:nth-child(2) { background-color: #fbbf24; color: white; } /* Reset */
+.btn:nth-child(2):hover { background-color: #f59e0b; }
+
+.btn:nth-child(3) { background-color: #ef4444; color: white; } /* Decrease */
+.btn:nth-child(3):hover { background-color: #dc2626; }
